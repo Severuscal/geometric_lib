@@ -35,3 +35,4 @@
 - 91bd881 - добавлен файл triangle.py/исправлена ошибка в вычислении rectangle.py
 - b517e41 - добавлены docstring во все функции
 - ff37bcb - добавлены тесты
+- 61317fc - Добавлен GitHub Actions workflow для запуска тестов
